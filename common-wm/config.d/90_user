@@ -1,0 +1,6 @@
+# start ibus
+# sleep needed for reliability
+# run ibus-config and manually select ibus
+# exec --no-startup-id sh -c "sleep 2 && ibus-daemon -drx"
+exec --no-startup-id sh -c "sleep 5 && ibus-daemon -drx"
+# NOTE: do NOT bind Mod4+space

@@ -1,0 +1,2 @@
+# Swaylock
+bindsym Mod4+L exec $wm.program.lock_sway
