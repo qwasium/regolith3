@@ -2,4 +2,4 @@
 wm.mod: Mod1
 wm.alt: Mod4
 
-wm.program.lock_sway: swaylock -f -c 000000
+wm.program.lock_sway: swaylock -f -c 0000AA
